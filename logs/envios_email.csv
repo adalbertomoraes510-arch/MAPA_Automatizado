@@ -1,0 +1,40 @@
+DataHora,Cliente,Email,Assunto,Status,Erro,ArquivoAnexo,TamanhoAnexo,DuracaoEnvioSeg
+2025-11-27 16:37:40,Empresagoogle,adalbertomoraes510@gmail.com,Solicitação de informações - Produtos Controlados (MAPA) - Empresagoogle,SUCESSO,,modelo_A.xlsx,8473,3.34
+2025-11-27 16:37:44,Empresuol,moraesad@uol.com.br,Solicitação de informações - Produtos Controlados (MAPA) - Empresuol,SUCESSO,,modelo_B.xlsx,8473,2.86
+2025-11-27 16:39:46,Empresagoogle,adalbertomoraes510@gmail.com,Solicitação de informações - Produtos Controlados (MAPA) - Empresagoogle,SUCESSO,,modelo_A.xlsx,8473,2.92
+2025-11-27 16:39:50,Empresuol,moraesad@uol.com.br,Solicitação de informações - Produtos Controlados (MAPA) - Empresuol,SUCESSO,,modelo_B.xlsx,8473,3.08
+2025-11-27 16:45:56,EmpresaAdalberto1,adalbertomoraes510@gmail.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaAdalberto1,SUCESSO,,modelo_A.xlsx,8473,3.15
+2025-11-27 16:46:00,EmpresaAdalberto2,moraesad@uol.com.br,Solicitação de informações - MAPA MAPA (EmpresaAdalberto2),SUCESSO,,modelo_B.xlsx,8473,2.97
+2025-11-27 16:46:04,EmpresaJoão,quimico@braccieavilla.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaJoão,SUCESSO,,modelo_A.xlsx,8473,2.92
+"2025-11-27 16:49:35,EmpresaAdalberto1,adalbertomoraes510@gmail.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaAdalberto1,ERRO,""(535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-11dcaed5f6bsm12904014c88.1 - gsmtp')"",modelo_A.xlsx,8473,1.81"
+"2025-11-27 16:49:38,EmpresaAdalberto2,moraesad@uol.com.br,Solicitação de informações - MAPA MAPA (EmpresaAdalberto2),ERRO,""(535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-2a965b47caasm9623459eec.6 - gsmtp')"",modelo_B.xlsx,8473,1.69"
+"2025-11-27 16:49:41,EmpresaJoão,quimico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaJoão,ERRO,""(535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-2a965b47caasm9623836eec.6 - gsmtp')"",modelo_A.xlsx,8473,1.68"
+2025-11-27 16:52:14,EmpresaAdalberto1,adalbertomoraes510@gmail.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaAdalberto1,SUCESSO,,modelo_A.xlsx,8473,3.13
+2025-11-27 16:52:18,EmpresaAdalberto2,moraesad@uol.com.br,Solicitação de informações - MAPA MAPA (EmpresaAdalberto2),SUCESSO,,modelo_B.xlsx,8473,2.99
+2025-11-27 16:52:22,EmpresaJoão,quimico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaJoão,SUCESSO,,modelo_A.xlsx,8473,2.75
+2025-11-28 09:43:50,EmpresaAdalberto1,adalbertomoraes510@gmail.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaAdalberto1,SUCESSO,,modelo_A.xlsx,8473,3.48
+2025-11-28 09:43:54,EmpresaAdalberto2,moraesad@uol.com.br,Solicitação de informações - MAPA MAPA (EmpresaAdalberto2),SUCESSO,,modelo_B.xlsx,8473,3.22
+2025-11-28 09:43:58,EmpresaJoão1,quimico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaJoão1,SUCESSO,,modelo_A.xlsx,8473,3.2
+2025-11-28 09:44:02,EmpresaJoão2,quimico@braccieavila.com,Solicitação de informações - MAPA MAPA (EmpresaJoão2),SUCESSO,,modelo_B.xlsx,8473,2.99
+2025-11-28 10:14:07,EmpresaAdalberto1,adalbertomoraes510@gmail.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaAdalberto1,SUCESSO,,modelo_A.xlsx,8473,4.28
+2025-11-28 10:14:11,EmpresaAdalberto2,moraesad@uol.com.br,Solicitação de informações - MAPA MAPA (EmpresaAdalberto2),SUCESSO,,modelo_B.xlsx,8473,3.19
+2025-11-28 10:14:15,EmpresaJoão1,quimico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaJoão1,SUCESSO,,modelo_A.xlsx,8473,3.26
+2025-11-28 10:14:21,EmpresaJoão2,quimico@braccieavila.com,Solicitação de informações - MAPA MAPA (EmpresaJoão2),SUCESSO,,modelo_B.xlsx,8473,4.78
+2025-11-28 10:14:26,EmrpesaTatiana1,juridico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmrpesaTatiana1,SUCESSO,,modelo_A.xlsx,8473,4.37
+2025-11-28 10:14:32,EmrpesaTatiana2,juridico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmrpesaTatiana2,SUCESSO,,modelo_B.xlsx,8473,4.28
+"2025-12-03 13:40:23,EmpresaJoão1,quimico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaJoão1,ERRO,""(535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-11dcae73bedsm82898368c88.0 - gsmtp')"",modelo_A.xlsx,8473,1.9"
+"2025-12-03 13:40:26,EmpresaJoão2,quimico@braccieavila.com,Solicitação de informações - MAPA MAPA (EmpresaJoão2),ERRO,""(535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-11dcae73bedsm82898707c88.0 - gsmtp')"",modelo_B.xlsx,8473,1.84"
+"2025-12-03 13:40:29,EmrpesaTatiana1,juridico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmrpesaTatiana1,ERRO,""(535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-11dcb04a07bsm86527965c88.7 - gsmtp')"",modelo_A.xlsx,8473,1.9"
+"2025-12-03 13:40:32,EmrpesaTatiana2,juridico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmrpesaTatiana2,ERRO,""(535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-11dcaee7076sm85471672c88.4 - gsmtp')"",modelo_B.xlsx,8473,1.99"
+2025-12-04 08:51:53,EmpresaJoão1,quimico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaJoão1,SUCESSO,,modelo_A.xlsx,8473,3.62
+2025-12-04 08:51:57,EmpresaJoão2,quimico@braccieavila.com,Solicitação de informações - MAPA MAPA (EmpresaJoão2),SUCESSO,,modelo_B.xlsx,8473,2.96
+2025-12-04 08:52:01,EmrpesaTatiana1,juridico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmrpesaTatiana1,SUCESSO,,modelo_A.xlsx,8473,3.03
+2025-12-04 08:52:06,EmrpesaTatiana2,juridico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmrpesaTatiana2,SUCESSO,,modelo_B.xlsx,8473,3.42
+2025-12-04 08:52:00,EmpresaJoão1,quimico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaJoão1,SUCESSO,,modelo_A.xlsx,8473,3.06
+2025-12-04 08:52:04,EmpresaJoão2,quimico@braccieavila.com,Solicitação de informações - MAPA MAPA (EmpresaJoão2),SUCESSO,,modelo_B.xlsx,8473,2.99
+2025-12-04 08:52:08,EmrpesaTatiana1,juridico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmrpesaTatiana1,SUCESSO,,modelo_A.xlsx,8473,3.28
+2025-12-04 08:52:12,EmrpesaTatiana2,juridico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmrpesaTatiana2,SUCESSO,,modelo_B.xlsx,8473,2.93
+2025-12-04 09:40:39,EmpresaJoão1,quimico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmpresaJoão1,SUCESSO,,modelo_A.xlsx,8473,2.88
+2025-12-04 09:40:43,EmpresaJoão2,quimico@braccieavila.com,Solicitação de informações - MAPA MAPA (EmpresaJoão2),SUCESSO,,modelo_B.xlsx,8473,2.87
+2025-12-04 09:40:47,EmrpesaTatiana1,juridico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmrpesaTatiana1,SUCESSO,,modelo_A.xlsx,8473,3.32
+2025-12-04 09:40:51,EmrpesaTatiana2,juridico@braccieavila.com,Solicitação de informações - Produtos Controlados (MAPA) - EmrpesaTatiana2,SUCESSO,,modelo_B.xlsx,8473,2.91

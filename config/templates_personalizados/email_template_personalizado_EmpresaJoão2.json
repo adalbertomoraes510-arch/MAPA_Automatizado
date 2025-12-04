@@ -1,0 +1,4 @@
+{
+    "assunto": "Solicitação de informações - MAPA {tipo_mapa} ({cliente})",
+    "corpo": "Bom dia, João, tudo bem?\n\nVenho solicitar as informações sobre a movimentação de produtos controlados em sua empresa durante o mês de {mes_referencia}/{ano_referencia}. A planilha que deverá ser preenchida já está disponível no drive. Solicito que quando disponibilizado a B&A seja alertada.\n\nPara que tenhamos tempo hábil de cumprir com o prazo estabelecido pela legislação em vigor em relação ao protocolo junto ao órgão, peço que as informações nos sejam enviadas até o dia {prazo_envio}, caso haja ultrapassagem desta data poderá haver um atraso na entrega do MAPA junto ao órgão correspondente.\n\nQualquer dúvida, estamos à inteira disposição.\n\nAtenciosamente,\n\nEquipe B&A Consultoria"
+}

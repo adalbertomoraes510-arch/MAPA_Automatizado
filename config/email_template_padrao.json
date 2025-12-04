@@ -1,0 +1,4 @@
+{
+    "assunto": "Solicitação de informações - Produtos Controlados ({tipo_mapa}) - {cliente}",
+    "corpo": "Bom dia, pessoal!\n\nEspero que estejam todos bem!\n\nGostaria de solicitar as informações sobre a movimentação de produtos controlados em sua empresa durante o mês de {mes_referencia} de {ano_referencia}. Segue em anexo a planilha para o preenchimento dos dados.\n\nEm virtude do prazo, pedimos que essas informações sejam enviadas até {prazo_envio} para que possamos cumprir os prazos legais sem contratempos.\n\nQualquer dúvida, fico à disposição.\n\nAtenciosamente,\n\nEquipe de Controle de Produtos"
+}

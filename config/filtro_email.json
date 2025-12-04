@@ -1,0 +1,10 @@
+{
+    "palavras_chave_assunto": [
+        "MAPA",
+        "Produtos Controlados",
+        "Movimentação",
+        "Controle de Produtos"
+    ],
+    "extensoes_permitidas": [".xlsx", ".xls"],
+    "verificar_remetente": true
+}
