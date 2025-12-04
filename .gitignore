@@ -1,16 +1,8 @@
-# Node
 node_modules/
-npm-debug.log
-
-# Python
+.env
 venv/
 __pycache__/
-*.pyc
-
-# Sistema
-.DS_Store
-Thumbs.db
-
-# Output
 output/
 logs/
+*.xlsx
+.DS_Store
